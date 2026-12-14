@@ -1,0 +1,17 @@
+{
+    "students": [
+        {
+            "type": "Student",
+            "full_name": "Козлов М.А",
+            "email": "koz853@mail.ru",
+            "student_id": "3598436",
+            "group": "М-24",
+            "grades": {
+                "Математика": [
+                    5
+                ]
+            }
+        }
+    ],
+    "teachers": []
+}

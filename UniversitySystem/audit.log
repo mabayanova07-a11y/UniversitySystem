@@ -1,0 +1,2 @@
+[2026-12-14T21:38:36] remove_student; args=(<services.manager.UniversityManager object at 0x000001D06CE2C690>, ''), kwargs={}; ERROR: StudentNotFoundError: Студент с номером  не найден.
+[2026-12-14T21:40:53] add_grade; args=(<services.manager.UniversityManager object at 0x000001D06CE2C690>, '3598436', 'Математика', 5), kwargs={}; result='Оценка 5 по предмету «Математика» добавлена студенту Козлов М.А.'
